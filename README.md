@@ -7,7 +7,6 @@ Node.js 22 или новее (LTS), npm. В папке проекта:
 node -p "require('node:crypto').randomBytes(32).toString('hex')"
 ```
 Вставьте результат в SESSION_SECRET. Учебные аккаунты из примера: user / user123, admin / admin123.
-При production cookie Secure требует HTTPS; для локальной защиты используйте npm run dev.
 
 ```sh
 npm ci

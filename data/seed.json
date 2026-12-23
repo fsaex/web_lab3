@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "text": "Ocean",
+    "width": 300,
+    "height": 180,
+    "background": "#286090",
+    "color": "#ffffff"
+  },
+  {
+    "id": "2",
+    "text": "Forest",
+    "width": 300,
+    "height": 180,
+    "background": "#386641",
+    "color": "#ffffff"
+  },
+  {
+    "id": "3",
+    "text": "Sunset",
+    "width": 320,
+    "height": 180,
+    "background": "#db6c35",
+    "color": "#ffffff"
+  },
+  {
+    "id": "4",
+    "text": "Night",
+    "width": 300,
+    "height": 200,
+    "background": "#252544",
+    "color": "#ffffff"
+  },
+  {
+    "id": "5",
+    "text": "Sand",
+    "width": 300,
+    "height": 180,
+    "background": "#e4c590",
+    "color": "#222222"
+  },
+  {
+    "id": "6",
+    "text": "Cloud",
+    "width": 300,
+    "height": 180,
+    "background": "#dbeafe",
+    "color": "#222222"
+  },
+  {
+    "id": "7",
+    "text": "Rose",
+    "width": 300,
+    "height": 180,
+    "background": "#be4567",
+    "color": "#ffffff"
+  },
+  {
+    "id": "8",
+    "text": "Lime",
+    "width": 300,
+    "height": 180,
+    "background": "#bde46c",
+    "color": "#222222"
+  },
+  {
+    "id": "9",
+    "text": "Stone",
+    "width": 300,
+    "height": 180,
+    "background": "#6b7280",
+    "color": "#ffffff"
+  },
+  {
+    "id": "10",
+    "text": "Lavender",
+    "width": 300,
+    "height": 180,
+    "background": "#9d83d1",
+    "color": "#222222"
+  },
+  {
+    "id": "11",
+    "text": "Coffee",
+    "width": 300,
+    "height": 180,
+    "background": "#795548",
+    "color": "#ffffff"
+  },
+  {
+    "id": "12",
+    "text": "Snow",
+    "width": 300,
+    "height": 180,
+    "background": "#f1f5f9",
+    "color": "#222222"
+  }
+]

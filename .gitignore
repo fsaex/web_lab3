@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.next/
+coverage/
+.env.local
+*.tsbuildinfo
+
+data/catalog.json
+data/catalog.json.*.tmp

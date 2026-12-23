@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+coverage
+.git
+.env*
+*.tsbuildinfo
+
+data/catalog.json
+data/catalog.json.*.tmp
